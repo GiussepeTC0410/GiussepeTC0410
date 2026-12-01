@@ -1,5 +1,14 @@
 # 👋 Hola, soy Giussepe Taquiri
 
+## 🔗 Enlaces directos
+
+- 📧 **Correo:** [giussepetaquiri@gmail.com](mailto:giussepetaquiri@gmail.com)
+- 💼 **LinkedIn:** [https://www.linkedin.com/in/giussepe-taquiri-calderon-0aa7b5338/](https://www.linkedin.com/in/giussepe-taquiri-calderon-0aa7b5338/)
+- 💻 **GitHub:** [https://github.com/GiussepeTC0410](https://github.com/GiussepeTC0410)
+- 📄 **CV (PDF):** [https://raw.githubusercontent.com/GiussepeTC0410/GiussepeTC0410/main/CV-Jhunior-Giussepe-Taquiri-Calderon.pdf](https://raw.githubusercontent.com/GiussepeTC0410/GiussepeTC0410/main/CV-Jhunior-Giussepe-Taquiri-Calderon.pdf)
+
+---
+
 ### Estudiante de Ingeniería de Software en la UPC | Backend Developer | Web & Mobile
 
 Soy estudiante de **Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (UPC)**, interesado en el desarrollo de software, arquitectura de aplicaciones y creación de soluciones digitales.
@@ -175,12 +184,21 @@ Proyecto FinTech orientado a desarrollar una solución digital para la **gestió
 
 # 📊 GitHub Stats
 
+### 📈 Contribuciones
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GiussepeTC0410&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GiussepeTC0410&theme=tokyonight" alt="Contribuciones en GitHub" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GiussepeTC0410&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=GiussepeTC0410&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones" />
+</p>
+
+### 📊 Estadísticas y lenguajes
+
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GiussepeTC0410&theme=tokyonight" alt="Estadísticas de GitHub" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GiussepeTC0410&theme=tokyonight" alt="Lenguajes más usados por commits" />
 </p>
 
 ---
