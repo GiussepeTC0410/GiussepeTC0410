@@ -106,49 +106,64 @@ Actualmente busco seguir fortaleciendo mi experiencia en **desarrollo de softwar
 
 # 🚀 Proyectos destacados
 
-## 🔧 AutoMatch — MobilFlow
+## 📱 [PayID — Mobile App](https://github.com/GiussepeTC0410/ayID-Mobile-App)
 
-Plataforma digital orientada a conectar **conductores con mecánicos** y facilitar la solicitud de servicios automotrices.
+Aplicación móvil multiplataforma para una plataforma digital de pagos basada en **microservicios**.
 
-### Participación
+- Desarrollo de la aplicación móvil con **Flutter** y **Dart**.
+- Diseño de arquitectura de microservicios y arquitectura hexagonal.
+- Modelado mediante **C4 Model** y diseño de Event Bus / Broker.
+- Diseño de componentes de seguridad y tokenización.
 
-- Desarrollo de APIs REST.
-- Implementación del módulo de **Calificación y Reputación**.
-- Desarrollo de funcionalidades para aplicación móvil.
-- Integración de servicios backend.
-- Trabajo colaborativo utilizando Git y GitFlow.
-- Documentación y validación de funcionalidades.
-
-**Tecnologías:** Java · Spring Boot · SQL · REST API · Android · Git
+**Tecnologías:** Dart · Flutter · C++ · Swift · Kotlin
 
 ---
 
-## 💳 PayID
+## 🏥 [MediCore — Backend](https://github.com/GiussepeTC0410/medicore-backend)
 
-Propuesta de arquitectura de software basada en **microservicios** para una plataforma digital.
+REST API para un sistema de gestión médica.
 
-### Participación
-
-- Diseño de arquitectura de microservicios.
-- Aplicación de arquitectura hexagonal.
-- Modelado mediante **C4 Model**.
-- Diseño de Event Bus / Broker.
-- Diseño de componentes de seguridad y tokenización.
+- Desarrollo de APIs REST con **Java** y **Spring Boot**.
+- Diseño de endpoints para la gestión de pacientes, citas y registros médicos.
 - Documentación técnica de la solución.
 
+**Tecnologías:** Java · Spring Boot · SQL · REST API · Git
+
 ---
 
-## 💰 TuCash
+## 💰 [MeldCash — Docs](https://github.com/GiussepeTC0410/meldcash-docs)
 
-Proyecto FinTech orientado a desarrollar una solución digital para la **gestión financiera**.
+Documentación técnica para una solución de gestión financiera.
 
-### Participación
+- Definición de requerimientos y user stories.
+- Estrategia de testing y consideraciones de seguridad.
+- Documentación del producto y del diseño de la solución.
 
-- Análisis de necesidades de usuarios.
-- Diseño de funcionalidades.
-- Diseño de solución digital.
-- Documentación del producto.
-- Diseño de interfaces y experiencia de usuario.
+---
+
+## 🔧 AutoMatch — MobilFlow
+
+Plataforma digital para conectar **conductores con mecánicos** y servicios automotrices.
+
+- Desarrollo de APIs REST con Spring Boot.
+- Implementación del módulo de **Calificación y Reputación**.
+- Desarrollo de funcionalidades para aplicación móvil (Android, Flutter).
+- Integración de servicios backend y validación funcional.
+
+**Tecnologías:** Java · Spring Boot · SQL · REST API · Android · Flutter · Git
+
+---
+
+## 💳 TuCash
+
+Proyecto FinTech para la **gestión de finanzas personales**.
+
+- Desarrollo de funcionalidades de gestión de gastos y transacciones.
+- Dashboard analítico para seguimiento financiero.
+- Validaciones de lógica de negocio y mejoras de accesibilidad (WCAG).
+- Planificación de Sprints con Scrum y GitFlow.
+
+**Tecnologías:** Java · Python · JavaScript · TypeScript · SQL · APIs REST · Swagger/OpenAPI
 
 ---
 
@@ -199,18 +214,18 @@ Proyecto FinTech orientado a desarrollar una solución digital para la **gestió
 ### 📈 Contribuciones
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GiussepeTC0410&theme=tokyonight" alt="Contribuciones en GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GiussepeTC0410&theme=github_dark" alt="Contribuciones en GitHub" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=GiussepeTC0410&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones" />
+  <img src="https://streak-stats.demolab.com/?user=GiussepeTC0410&theme=github_dark&hide_border=true&locale=es" alt="Racha de contribuciones" />
 </p>
 
 ### 📊 Estadísticas y lenguajes
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GiussepeTC0410&theme=tokyonight" alt="Estadísticas de GitHub" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GiussepeTC0410&theme=tokyonight" alt="Lenguajes más usados por commits" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=GiussepeTC0410&theme=github_dark" alt="Estadísticas de GitHub" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GiussepeTC0410&theme=github_dark" alt="Lenguajes más usados por commits" />
 </p>
 
 ---
