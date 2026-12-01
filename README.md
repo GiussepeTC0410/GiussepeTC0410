@@ -1,11 +1,17 @@
-# 👋 Hola, soy Giussepe Taquiri
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:70a5fd&height=200&section=header&text=Giussepe%20Taquiri&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Backend%20Developer%20%7C%20Web%20%26%20Mobile&descSize=18&descColor=a9b1d6&descAlignY=55" width="100%" />
+</p>
 
-## 🔗 Enlaces directos
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Estudiante+de+Ingenier%C3%ADa+de+Software+%7C+UPC;Backend+%E2%80%A2+Web+%E2%80%A2+Mobile+Developer;Construyendo+soluciones+con+c%C3%B3digo+%F0%9F%9A%80" alt="Typing SVG" />
+</p>
 
-- 📧 **Correo:** [giussepetaquiri@gmail.com](mailto:giussepetaquiri@gmail.com)
-- 💼 **LinkedIn:** [https://www.linkedin.com/in/giussepe-taquiri-calderon-0aa7b5338/](https://www.linkedin.com/in/giussepe-taquiri-calderon-0aa7b5338/)
-- 💻 **GitHub:** [https://github.com/GiussepeTC0410](https://github.com/GiussepeTC0410)
-- 📄 **CV (PDF):** [https://raw.githubusercontent.com/GiussepeTC0410/GiussepeTC0410/main/CV-Jhunior-Giussepe-Taquiri-Calderon.pdf](https://raw.githubusercontent.com/GiussepeTC0410/GiussepeTC0410/main/CV-Jhunior-Giussepe-Taquiri-Calderon.pdf)
+<p align="center">
+  <a href="mailto:giussepetaquiri@gmail.com"><img src="https://img.shields.io/badge/giussepetaquiri%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/giussepe-taquiri-calderon-0aa7b5338/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/GiussepeTC0410"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://raw.githubusercontent.com/GiussepeTC0410/GiussepeTC0410/main/CV-Jhunior-Giussepe-Taquiri-Calderon.pdf"><img src="https://img.shields.io/badge/Descargar%20CV-PDF-EA4335?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
+</p>
 
 ---
 
@@ -89,6 +95,8 @@ Actualmente busco seguir fortaleciendo mi experiencia en **desarrollo de softwar
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Kiro](https://img.shields.io/badge/Kiro-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-6C3483?style=for-the-badge&logo=rocket&logoColor=white)
 
 ---
 
