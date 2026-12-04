@@ -114,7 +114,7 @@ Actualmente busco seguir fortaleciendo mi experiencia en **desarrollo de softwar
 
 # 🚀 Proyectos destacados
 
-## 🎓 [EduTrack — Plataforma de Riesgo Académico](https://github.com/edutrack-pe)
+## [EduTrack — Plataforma de Riesgo Académico](https://github.com/edutrack-pe)
 
 Plataforma de seguimiento académico con **predicción de riesgo mediante Machine Learning**.
 
@@ -128,7 +128,7 @@ Plataforma de seguimiento académico con **predicción de riesgo mediante Machin
 
 ---
 
-## 🔐 [SafeCore — Sistema IoT de Seguridad](https://github.com/PrimeCoreGroup)
+## [SafeCore — Sistema IoT de Seguridad](https://github.com/PrimeCoreGroup)
 
 Sistema de seguridad IoT con firmware **ESP32**, aplicación móvil y web.
 
@@ -141,7 +141,7 @@ Sistema de seguridad IoT con firmware **ESP32**, aplicación móvil y web.
 
 ---
 
-## 📱 [PayID — Mobile App](https://github.com/GiussepeTC0410/ayID-Mobile-App)
+## [PayID — Mobile App](https://github.com/GiussepeTC0410/ayID-Mobile-App)
 
 Aplicación móvil multiplataforma para una plataforma digital de pagos basada en **microservicios**.
 
@@ -154,7 +154,7 @@ Aplicación móvil multiplataforma para una plataforma digital de pagos basada e
 
 ---
 
-## 🏥 [MediCore — Backend](https://github.com/GiussepeTC0410/medicore-backend)
+## [MediCore — Backend](https://github.com/GiussepeTC0410/medicore-backend)
 
 REST API para un sistema de gestión médica.
 
@@ -166,7 +166,7 @@ REST API para un sistema de gestión médica.
 
 ---
 
-## 💰 [MeldCash — Docs](https://github.com/GiussepeTC0410/meldcash-docs)
+## [MeldCash — Docs](https://github.com/GiussepeTC0410/meldcash-docs)
 
 Documentación técnica para una solución de gestión financiera.
 
@@ -176,7 +176,7 @@ Documentación técnica para una solución de gestión financiera.
 
 ---
 
-## 🔧 [AutoMatch — MobilFlow](https://github.com/orgs/MobilFlow/repositories)
+## [AutoMatch — MobilFlow](https://github.com/orgs/MobilFlow/repositories)
 
 Plataforma digital para conectar **conductores con mecánicos** y servicios automotrices.
 
@@ -189,7 +189,7 @@ Plataforma digital para conectar **conductores con mecánicos** y servicios auto
 
 ---
 
-## 💳 [TuCash](https://github.com/orgs/TuCash/repositories)
+## [TuCash](https://github.com/orgs/TuCash/repositories)
 
 Proyecto FinTech para la **gestión de finanzas personales**.
 
