@@ -47,12 +47,14 @@ Actualmente busco seguir fortaleciendo mi experiencia en **desarrollo de softwar
 ![C%23](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET%208-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 ### 🌐 Frontend & Web
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -100,6 +102,8 @@ Actualmente busco seguir fortaleciendo mi experiencia en **desarrollo de softwar
 ![Kiro](https://img.shields.io/badge/Kiro-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Antigravity](https://img.shields.io/badge/Antigravity-6C3483?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyTDQgMjBoMTZMMTIgMnptMCA0bDUuNSAxMmgtMTFMMTIgNnoiLz48L3N2Zz4=&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
@@ -109,6 +113,33 @@ Actualmente busco seguir fortaleciendo mi experiencia en **desarrollo de softwar
 ---
 
 # 🚀 Proyectos destacados
+
+## 🎓 [EduTrack — Plataforma de Riesgo Académico](https://github.com/edutrack-pe)
+
+Plataforma de seguimiento académico con **predicción de riesgo mediante Machine Learning**.
+
+- Frontend **React + Vite + TypeScript** con dashboard de semáforos de riesgo.
+- Backend **FastAPI** (Python) con JWT/RBAC y MySQL.
+- Microservicio ML con **Random Forest** para predicción de riesgo académico.
+- Infraestructura con **Docker**, **Terraform** y despliegue en **AWS** (EC2 + RDS).
+- Documentación completa: arquitectura C4, UML, ER, API, ADR.
+
+**Tecnologías:** React · TypeScript · FastAPI · Python · MySQL · Docker · Terraform · AWS · ML
+
+---
+
+## 🔐 [SafeCore — Sistema IoT de Seguridad](https://github.com/PrimeCoreGroup)
+
+Sistema de seguridad IoT con firmware **ESP32**, aplicación móvil y web.
+
+- Firmware ESP32 con alarma local y telemetría HTTPS.
+- Aplicación móvil con **Flutter** y **Dart**.
+- Web app con **Vue.js** para monitoreo.
+- Backend con **C#** y **.NET**.
+
+**Tecnologías:** C# · .NET · Vue.js · Flutter · Dart · Python · ESP32
+
+---
 
 ## 📱 [PayID — Mobile App](https://github.com/GiussepeTC0410/ayID-Mobile-App)
 
@@ -175,11 +206,12 @@ Proyecto FinTech para la **gestión de finanzas personales**.
 
 - 🏗️ Arquitectura de software avanzada
 - ☁️ Cloud Computing
-- 🤖 Inteligencia Artificial
+- 🤖 Machine Learning e Inteligencia Artificial
 - 📊 Análisis de datos
 - 📈 Power BI
 - ⚙️ Automatización de procesos
 - 🔗 Microservicios
+- 📡 IoT y sistemas embebidos
 - 🔐 Seguridad de aplicaciones
 
 ---

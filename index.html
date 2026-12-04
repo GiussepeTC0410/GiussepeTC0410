@@ -771,9 +771,10 @@ img { max-width: 100%; display: block; }
         <div>&nbsp;</div>
         <div><span class="prompt">~</span> <span class="cmd">cat skills.json</span></div>
         <div>{</div>
-        <div>&nbsp; <span class="string">"backend"</span>: [<span class="string">"Java"</span>, <span class="string">"Spring"</span>, <span class="string">"C#"</span>],</div>
+        <div>&nbsp; <span class="string">"backend"</span>: [<span class="string">"Java"</span>, <span class="string">"Spring"</span>, <span class="string">"FastAPI"</span>],</div>
         <div>&nbsp; <span class="string">"frontend"</span>: [<span class="string">"React"</span>, <span class="string">"Vue"</span>, <span class="string">"TS"</span>],</div>
         <div>&nbsp; <span class="string">"mobile"</span>: [<span class="string">"Flutter"</span>, <span class="string">"Kotlin"</span>],</div>
+        <div>&nbsp; <span class="string">"devops"</span>: [<span class="string">"Docker"</span>, <span class="string">"AWS"</span>, <span class="string">"Terraform"</span>],</div>
         <div>&nbsp; <span class="string">"arch"</span>: [<span class="string">"Microservices"</span>, <span class="string">"Clean"</span>]</div>
         <div>}</div>
         <div>&nbsp;</div>
@@ -794,11 +795,14 @@ img { max-width: 100%; display: block; }
     <span class="marquee-item">APIs REST</span>
     <span class="marquee-item">Microservices</span>
     <span class="marquee-item">Clean Code</span>
+    <span class="marquee-item">Machine Learning</span>
     <span class="marquee-item">Data Analytics</span>
     <span class="marquee-item">Cloud Computing</span>
+    <span class="marquee-item">IoT</span>
     <span class="marquee-item">Backend Development</span>
     <span class="marquee-item">Software Architecture</span>
     <span class="marquee-item">Mobile Apps</span>
+    <span class="marquee-item">Machine Learning</span>
     <span class="marquee-item">APIs REST</span>
     <span class="marquee-item">Microservices</span>
     <span class="marquee-item">Clean Code</span>
@@ -824,7 +828,7 @@ img { max-width: 100%; display: block; }
     <div class="reveal">
       <div class="about-stats">
         <div class="stat">
-          <div class="stat-value">6<span class="accent">+</span></div>
+          <div class="stat-value">9<span class="accent">+</span></div>
           <div class="stat-label">Proyectos académicos</div>
         </div>
         <div class="stat">
@@ -854,30 +858,53 @@ img { max-width: 100%; display: block; }
     <p>Aplicaciones y sistemas desarrollados en contextos académicos y de aprendizaje.</p>
   </div>
 
-  <!-- Featured: AutoMatch -->
+  <!-- Featured: EduTrack -->
   <div class="project-featured reveal">
     <div class="project-featured-visual">
       <div class="pf-pattern"></div>
       <div class="pf-icon">
-        <svg width="48" height="48" fill="none" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg width="48" height="48" fill="none" viewBox="0 0 24 24"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.5 13.5v4L12 21l6.5-3.5v-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
     </div>
     <div class="project-featured-info">
-      <div class="project-type">Plataforma Full Stack</div>
-      <h3>AutoMatch — MobilFlow</h3>
-      <p class="desc">Plataforma digital para conectar conductores con mecánicos y servicios automotrices. APIs REST con Spring Boot, módulo de calificación y reputación, e integración con aplicaciones móviles Android y Flutter.</p>
+      <div class="project-type">Full Stack + Machine Learning</div>
+      <h3>EduTrack</h3>
+      <p class="desc">Plataforma de seguimiento académico con predicción de riesgo mediante Machine Learning. Frontend React + TypeScript con dashboard de semáforos, backend FastAPI con JWT/RBAC, microservicio ML con Random Forest e infraestructura en AWS con Docker y Terraform.</p>
       <div class="project-meta">
-        <span class="chip">Java</span>
-        <span class="chip">Spring Boot</span>
-        <span class="chip">Android</span>
-        <span class="chip">Flutter</span>
-        <span class="chip">SQL</span>
+        <span class="chip">React</span>
+        <span class="chip">TypeScript</span>
+        <span class="chip">FastAPI</span>
+        <span class="chip">Python</span>
+        <span class="chip">ML</span>
+        <span class="chip">AWS</span>
+        <span class="chip">Docker</span>
       </div>
     </div>
   </div>
 
   <!-- Grid: other projects -->
   <div class="projects-grid reveal">
+    <a href="https://github.com/PrimeCoreGroup" class="project-cell">
+      <div class="project-type">IoT + Full Stack</div>
+      <h3>SafeCore</h3>
+      <p class="desc">Sistema IoT de seguridad con firmware ESP32, app móvil Flutter, web app Vue y backend .NET. Telemetría HTTPS y alarma local.</p>
+      <div class="tags">
+        <span class="tag-sm">C#</span><span class="tag-sm">.NET</span><span class="tag-sm">Vue</span><span class="tag-sm">Flutter</span><span class="tag-sm">ESP32</span>
+      </div>
+      <div class="foot">
+        <span></span>
+        <span class="project-link">View <svg width="12" height="12" fill="none" viewBox="0 0 16 16"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+    </a>
+    <div class="project-cell">
+      <div class="project-type">Plataforma Full Stack</div>
+      <h3>AutoMatch — MobilFlow</h3>
+      <p class="desc">Plataforma para conectar conductores con mecánicos. APIs REST con Spring Boot, calificación y reputación, apps Android y Flutter.</p>
+      <div class="tags">
+        <span class="tag-sm">Java</span><span class="tag-sm">Spring Boot</span><span class="tag-sm">Flutter</span>
+      </div>
+      <div class="foot"><span></span><span></span></div>
+    </div>
     <a href="https://github.com/GiussepeTC0410/ayID-Mobile-App" class="project-cell">
       <div class="project-type">Mobile</div>
       <h3>PayID</h3>
@@ -960,7 +987,7 @@ img { max-width: 100%; display: block; }
         Backend
       </div>
       <div class="stack-items">
-        <span class="stack-chip">Java</span><span class="stack-chip">Spring Boot</span><span class="stack-chip">C#</span><span class="stack-chip">.NET</span><span class="stack-chip">Node.js</span><span class="stack-chip">Python</span>
+        <span class="stack-chip">Java</span><span class="stack-chip">Spring Boot</span><span class="stack-chip">Python</span><span class="stack-chip">FastAPI</span><span class="stack-chip">C#</span><span class="stack-chip">.NET</span><span class="stack-chip">Node.js</span>
       </div>
     </div>
     <div class="stack-group reveal">
@@ -1005,7 +1032,7 @@ img { max-width: 100%; display: block; }
         Tools & DevOps
       </div>
       <div class="stack-items">
-        <span class="stack-chip">Git</span><span class="stack-chip">Docker</span><span class="stack-chip">Postman</span><span class="stack-chip">Bruno</span><span class="stack-chip">Swagger</span><span class="stack-chip">Linux</span><span class="stack-chip">Figma</span><span class="stack-chip">Cursor</span><span class="stack-chip">Kiro</span>
+        <span class="stack-chip">Git</span><span class="stack-chip">Docker</span><span class="stack-chip">Terraform</span><span class="stack-chip">AWS</span><span class="stack-chip">Postman</span><span class="stack-chip">Bruno</span><span class="stack-chip">Swagger</span><span class="stack-chip">Linux</span><span class="stack-chip">Figma</span><span class="stack-chip">Cursor</span><span class="stack-chip">Kiro</span>
       </div>
     </div>
   </div>
