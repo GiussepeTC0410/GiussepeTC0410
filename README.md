@@ -1,9 +1,13 @@
-<h1 align="center">👋 Hola, soy <a href="https://github.com/GiussepeTC0410">Giussepe Taquiri</a></h1>
+<p align="center">
+  <img src="giussepe.png" alt="Giussepe Taquiri" width="150" style="border-radius: 50%;" />
+</p>
 
-<h3 align="center">🚀 Backend Developer · Web & Mobile · Estudiante de Ing. de Software — UPC 🇵🇪</h3>
+<h1 align="center"><a href="https://github.com/GiussepeTC0410">GIUSSEPE TAQUIRI</a></h1>
+
+<h3 align="center">Backend Developer · Web & Mobile · Software Engineering Student — UPC 🇵🇪</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Backend+%E2%80%A2+Web+%E2%80%A2+Mobile+Developer;Java+%7C+Spring+Boot+%7C+Flutter+%7C+.NET;Construyendo+soluciones+con+c%C3%B3digo+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=500&lines=Backend+%E2%80%A2+Web+%E2%80%A2+Mobile+Developer;Java+%7C+Spring+Boot+%7C+FastAPI+%7C+Flutter;Building+solutions+with+code+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <p align="center">

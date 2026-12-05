@@ -698,6 +698,59 @@ img { max-width: 100%; display: block; }
 .footer-right a { color: var(--ink-muted); transition: color 0.15s; }
 .footer-right a:hover { color: var(--accent); }
 
+/* ═══ HERO PHOTO ═══ */
+.hero-photo {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent);
+  box-shadow: 0 0 40px color-mix(in srgb, var(--accent) 20%, transparent);
+  margin-bottom: 20px;
+}
+.hero-name {
+  font-family: var(--font-heading);
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+.hero-name .accent { color: var(--accent); letter-spacing: 0.08em; }
+
+/* ═══ LANG TOGGLE ═══ */
+.lang-toggle {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 100px;
+  padding: 4px;
+  display: inline-flex;
+  gap: 0;
+  cursor: pointer;
+}
+.lang-btn {
+  padding: 5px 12px;
+  border-radius: 100px;
+  border: none;
+  background: transparent;
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.lang-btn.active {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+[data-lang="en"] [data-es] { display: none !important; }
+[data-lang="es"] [data-en] { display: none !important; }
+
 /* ═══ PROGRESS BAR ═══ */
 .progress-bar {
   position: fixed;
@@ -743,6 +796,10 @@ img { max-width: 100%; display: block; }
       <a href="#about">About</a>
       <a href="#projects">Work</a>
       <a href="#stack">Stack</a>
+      <div class="lang-toggle">
+        <button class="lang-btn active" onclick="setLang('es')">ES</button>
+        <button class="lang-btn" onclick="setLang('en')">EN</button>
+      </div>
       <a href="#contact" class="nav-cta">Contact</a>
     </div>
   </div>
@@ -752,15 +809,18 @@ img { max-width: 100%; display: block; }
 <section class="hero">
   <div class="hero-grid">
     <div>
-      <div class="hero-eyebrow reveal"><span class="dot"></span> Open to opportunities</div>
+      <img src="giussepe.png" alt="Giussepe Taquiri" class="hero-photo reveal">
+      <div class="hero-eyebrow reveal"><span class="dot"></span> <span data-es>Abierto a oportunidades</span><span data-en>Open to opportunities</span></div>
+      <div class="hero-name reveal">GIUSSEPE <span class="accent">TAQUIRI</span></div>
       <h1 class="reveal">Software<br>Engineer <span class="accent">&</span><br>Builder</h1>
-      <p class="hero-desc reveal">Transformando problemas complejos en soluciones digitales. Backend, Web & Mobile con Java, Spring Boot, Flutter y arquitecturas escalables.</p>
+      <p class="hero-desc reveal" data-es>Transformando problemas complejos en soluciones digitales. Backend, Web & Mobile con Java, Spring Boot, Flutter y arquitecturas escalables.</p>
+      <p class="hero-desc reveal" data-en>Turning complex problems into digital solutions. Backend, Web & Mobile with Java, Spring Boot, Flutter and scalable architectures.</p>
       <div class="hero-actions reveal">
         <a href="#projects" class="btn btn-primary">
           <svg width="16" height="16" fill="none" viewBox="0 0 16 16"><path d="M8 1v9m0 0L5 7m3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          View Projects
+          <span data-es>Ver Proyectos</span><span data-en>View Projects</span>
         </a>
-        <a href="https://raw.githubusercontent.com/GiussepeTC0410/GiussepeTC0410/main/CV-Jhunior-Giussepe-Taquiri-Calderon.pdf" class="btn btn-ghost">Download CV</a>
+        <a href="https://raw.githubusercontent.com/GiussepeTC0410/GiussepeTC0410/main/CV-Jhunior-Giussepe-Taquiri-Calderon.pdf" class="btn btn-ghost"><span data-es>Descargar CV</span><span data-en>Download CV</span></a>
       </div>
     </div>
     <div class="hero-terminal reveal">
@@ -818,30 +878,36 @@ img { max-width: 100%; display: block; }
   <div class="about-grid">
     <div class="reveal">
       <div class="about-label">// About</div>
-      <h2>Estudiante de Ingeniería de Software construyendo el futuro con código</h2>
-      <div class="about-text">
+      <h2 data-es>Estudiante de Ingeniería de Software construyendo el futuro con código</h2>
+      <h2 data-en>Software Engineering Student building the future with code</h2>
+      <div class="about-text" data-es>
         <p>Soy Giussepe Taquiri, estudiante de séptimo ciclo de Ingeniería de Software en la Universidad Peruana de Ciencias Aplicadas (UPC). Me especializo en desarrollo backend y arquitectura de software, con experiencia práctica en aplicaciones web y mobile.</p>
         <p>He participado en proyectos académicos desarrollando APIs REST, implementando lógica de negocio, integrando servicios y construyendo interfaces. Trabajo con Java, Spring Boot, C#, .NET, Flutter y bases de datos relacionales, aplicando metodologías ágiles y buenas prácticas de ingeniería.</p>
         <p>Me interesa la intersección entre backend robusto, arquitecturas escalables e inteligencia artificial. Busco oportunidades para crecer como ingeniero y contribuir a equipos que resuelvan problemas reales con tecnología.</p>
+      </div>
+      <div class="about-text" data-en>
+        <p>I'm Giussepe Taquiri, a 7th-semester Software Engineering student at Universidad Peruana de Ciencias Aplicadas (UPC). I specialize in backend development and software architecture, with hands-on experience in web and mobile applications.</p>
+        <p>I've built academic projects developing REST APIs, implementing business logic, integrating services and building interfaces. I work with Java, Spring Boot, C#, .NET, Flutter and relational databases, applying agile methodologies and engineering best practices.</p>
+        <p>I'm interested in the intersection of robust backend systems, scalable architectures and artificial intelligence. I'm looking for opportunities to grow as an engineer and contribute to teams solving real problems with technology.</p>
       </div>
     </div>
     <div class="reveal">
       <div class="about-stats">
         <div class="stat">
           <div class="stat-value">9<span class="accent">+</span></div>
-          <div class="stat-label">Proyectos académicos</div>
+          <div class="stat-label"><span data-es>Proyectos académicos</span><span data-en>Academic projects</span></div>
         </div>
         <div class="stat">
           <div class="stat-value">8</div>
-          <div class="stat-label">Repositorios públicos</div>
+          <div class="stat-label"><span data-es>Repositorios públicos</span><span data-en>Public repositories</span></div>
         </div>
         <div class="stat">
-          <div class="stat-value">7<span class="accent">mo</span></div>
-          <div class="stat-label">Ciclo en UPC</div>
+          <div class="stat-value">7<span class="accent" data-es>mo</span><span class="accent" data-en>th</span></div>
+          <div class="stat-label"><span data-es>Ciclo en UPC</span><span data-en>Semester at UPC</span></div>
         </div>
         <div class="stat">
           <div class="stat-value">3</div>
-          <div class="stat-label">Certificaciones</div>
+          <div class="stat-label"><span data-es>Certificaciones</span><span data-en>Certifications</span></div>
         </div>
       </div>
     </div>
@@ -853,9 +919,9 @@ img { max-width: 100%; display: block; }
   <div class="section-header reveal">
     <div>
       <div class="label">// Selected Works</div>
-      <h2>Proyectos Destacados</h2>
+      <h2><span data-es>Proyectos Destacados</span><span data-en>Featured Projects</span></h2>
     </div>
-    <p>Aplicaciones y sistemas desarrollados en contextos académicos y de aprendizaje.</p>
+    <p><span data-es>Aplicaciones y sistemas desarrollados en contextos académicos y de aprendizaje.</span><span data-en>Applications and systems built in academic and learning contexts.</span></p>
   </div>
 
   <!-- Featured: EduTrack -->
@@ -869,7 +935,8 @@ img { max-width: 100%; display: block; }
     <div class="project-featured-info">
       <div class="project-type">Full Stack + Machine Learning</div>
       <h3>EduTrack</h3>
-      <p class="desc">Plataforma de seguimiento académico con predicción de riesgo mediante Machine Learning. Frontend React + TypeScript con dashboard de semáforos, backend FastAPI con JWT/RBAC, microservicio ML con Random Forest e infraestructura en AWS con Docker y Terraform.</p>
+      <p class="desc" data-es>Plataforma de seguimiento académico con predicción de riesgo mediante Machine Learning. Frontend React + TypeScript con dashboard de semáforos, backend FastAPI con JWT/RBAC, microservicio ML con Random Forest e infraestructura en AWS con Docker y Terraform.</p>
+      <p class="desc" data-en>Academic tracking platform with ML-powered risk prediction. React + TypeScript frontend with traffic-light dashboard, FastAPI backend with JWT/RBAC, ML microservice with Random Forest, and AWS infrastructure with Docker and Terraform.</p>
       <div class="project-meta">
         <span class="chip">React</span>
         <span class="chip">TypeScript</span>
@@ -887,7 +954,8 @@ img { max-width: 100%; display: block; }
     <a href="https://github.com/PrimeCoreGroup" class="project-cell">
       <div class="project-type">IoT + Full Stack</div>
       <h3>SafeCore</h3>
-      <p class="desc">Sistema IoT de seguridad con firmware ESP32, app móvil Flutter, web app Vue y backend .NET. Telemetría HTTPS y alarma local.</p>
+      <p class="desc" data-es>Sistema IoT de seguridad con firmware ESP32, app móvil Flutter, web app Vue y backend .NET. Telemetría HTTPS y alarma local.</p>
+      <p class="desc" data-en>IoT security system with ESP32 firmware, Flutter mobile app, Vue web app and .NET backend. HTTPS telemetry and local alarm.</p>
       <div class="tags">
         <span class="tag-sm">C#</span><span class="tag-sm">.NET</span><span class="tag-sm">Vue</span><span class="tag-sm">Flutter</span><span class="tag-sm">ESP32</span>
       </div>
@@ -899,7 +967,8 @@ img { max-width: 100%; display: block; }
     <a href="https://github.com/orgs/MobilFlow/repositories" class="project-cell">
       <div class="project-type">Plataforma Full Stack</div>
       <h3>AutoMatch — MobilFlow</h3>
-      <p class="desc">Plataforma para conectar conductores con mecánicos. APIs REST con Spring Boot, calificación y reputación, apps Android y Flutter.</p>
+      <p class="desc" data-es>Plataforma para conectar conductores con mecánicos. APIs REST con Spring Boot, calificación y reputación, apps Android y Flutter.</p>
+      <p class="desc" data-en>Platform connecting drivers with mechanics. REST APIs with Spring Boot, rating and reputation module, Android and Flutter apps.</p>
       <div class="tags">
         <span class="tag-sm">Java</span><span class="tag-sm">Spring Boot</span><span class="tag-sm">Flutter</span>
       </div>
@@ -911,7 +980,8 @@ img { max-width: 100%; display: block; }
     <a href="https://github.com/GiussepeTC0410/ayID-Mobile-App" class="project-cell">
       <div class="project-type">Mobile</div>
       <h3>PayID</h3>
-      <p class="desc">App móvil multiplataforma para pagos. Microservicios, arquitectura hexagonal y C4 Model.</p>
+      <p class="desc" data-es>App móvil multiplataforma para pagos. Microservicios, arquitectura hexagonal y C4 Model.</p>
+      <p class="desc" data-en>Cross-platform mobile payment app. Microservices, hexagonal architecture and C4 Model.</p>
       <div class="tags">
         <span class="tag-sm">Dart</span><span class="tag-sm">Flutter</span><span class="tag-sm">Kotlin</span>
       </div>
@@ -923,7 +993,8 @@ img { max-width: 100%; display: block; }
     <a href="https://github.com/GiussepeTC0410/medicore-backend" class="project-cell">
       <div class="project-type">Backend</div>
       <h3>MediCore</h3>
-      <p class="desc">REST API para gestión médica. Endpoints para pacientes, citas y registros con Java y Spring Boot.</p>
+      <p class="desc" data-es>REST API para gestión médica. Endpoints para pacientes, citas y registros con Java y Spring Boot.</p>
+      <p class="desc" data-en>REST API for medical management. Endpoints for patients, appointments and records with Java and Spring Boot.</p>
       <div class="tags">
         <span class="tag-sm">Java</span><span class="tag-sm">Spring Boot</span><span class="tag-sm">SQL</span>
       </div>
@@ -935,7 +1006,8 @@ img { max-width: 100%; display: block; }
     <a href="https://github.com/GiussepeTC0410/meldcash-docs" class="project-cell">
       <div class="project-type">Documentation</div>
       <h3>MeldCash</h3>
-      <p class="desc">Documentación técnica para gestión financiera. Requerimientos, user stories y seguridad.</p>
+      <p class="desc" data-es>Documentación técnica para gestión financiera. Requerimientos, user stories y seguridad.</p>
+      <p class="desc" data-en>Technical documentation for financial management. Requirements, user stories and security.</p>
       <div class="tags">
         <span class="tag-sm">Docs</span><span class="tag-sm">Testing</span><span class="tag-sm">Security</span>
       </div>
@@ -947,7 +1019,8 @@ img { max-width: 100%; display: block; }
     <a href="https://github.com/orgs/TuCash/repositories" class="project-cell">
       <div class="project-type">FinTech</div>
       <h3>TuCash</h3>
-      <p class="desc">Gestión de finanzas personales. Dashboard analítico, validaciones de negocio y mejoras WCAG.</p>
+      <p class="desc" data-es>Gestión de finanzas personales. Dashboard analítico, validaciones de negocio y mejoras WCAG.</p>
+      <p class="desc" data-en>Personal finance management. Analytics dashboard, business validations and WCAG improvements.</p>
       <div class="tags">
         <span class="tag-sm">Python</span><span class="tag-sm">TypeScript</span><span class="tag-sm">Swagger</span>
       </div>
@@ -959,7 +1032,8 @@ img { max-width: 100%; display: block; }
     <div class="project-cell">
       <div class="project-type">IoT</div>
       <h3>SmartFlow</h3>
-      <p class="desc">Monitoreo basado en IoT. Backend con integración de dispositivos para datos en tiempo real.</p>
+      <p class="desc" data-es>Monitoreo basado en IoT. Backend con integración de dispositivos para datos en tiempo real.</p>
+      <p class="desc" data-en>IoT-based monitoring. Backend with device integration for real-time data.</p>
       <div class="tags">
         <span class="tag-sm">C#</span><span class="tag-sm">.NET</span><span class="tag-sm">IoT</span>
       </div>
@@ -968,7 +1042,8 @@ img { max-width: 100%; display: block; }
     <div class="project-cell">
       <div class="project-type">Cybersecurity</div>
       <h3>Security Portfolio</h3>
-      <p class="desc">Portfolio de ciberseguridad del Google Cybersecurity Certificate con laboratorios y análisis.</p>
+      <p class="desc" data-es>Portfolio de ciberseguridad del Google Cybersecurity Certificate con laboratorios y análisis.</p>
+      <p class="desc" data-en>Cybersecurity portfolio from Google Cybersecurity Certificate with labs and analysis.</p>
       <div class="tags">
         <span class="tag-sm">Security</span><span class="tag-sm">Network</span><span class="tag-sm">Linux</span>
       </div>
@@ -982,9 +1057,9 @@ img { max-width: 100%; display: block; }
   <div class="section-header reveal">
     <div>
       <div class="label">// Tech Stack</div>
-      <h2>Tecnologías</h2>
+      <h2><span data-es>Tecnologías</span><span data-en>Technologies</span></h2>
     </div>
-    <p>Herramientas y lenguajes con los que construyo soluciones.</p>
+    <p><span data-es>Herramientas y lenguajes con los que construyo soluciones.</span><span data-en>Tools and languages I use to build solutions.</span></p>
   </div>
   <div class="stack-grid">
     <div class="stack-group reveal">
@@ -1049,29 +1124,29 @@ img { max-width: 100%; display: block; }
   <div class="section-header reveal">
     <div>
       <div class="label">// Timeline</div>
-      <h2>Trayectoria</h2>
+      <h2><span data-es>Trayectoria</span><span data-en>Timeline</span></h2>
     </div>
   </div>
   <div class="timeline">
     <div class="tl-item reveal">
       <div class="tl-date">Nov 2026</div>
       <h3>Hackathon Build with Gemini</h3>
-      <div class="sub">Facultad de Ingeniería UPC &middot; Certificado de participación</div>
+      <div class="sub"><span data-es>Facultad de Ingeniería UPC &middot; Certificado de participación</span><span data-en>UPC Engineering School &middot; Certificate of participation</span></div>
     </div>
     <div class="tl-item reveal">
       <div class="tl-date">Jun 2026</div>
       <h3>Google Cybersecurity Certificate</h3>
-      <div class="sub">Google Career Certificates &middot; Coursera &middot; 9 cursos completados</div>
+      <div class="sub"><span data-es>Google Career Certificates &middot; Coursera &middot; 9 cursos completados</span><span data-en>Google Career Certificates &middot; Coursera &middot; 9 courses completed</span></div>
     </div>
     <div class="tl-item reveal">
       <div class="tl-date">Oct 2025</div>
       <h3>Python Web Data & Data Structures</h3>
-      <div class="sub">University of Michigan &middot; Coursera &middot; 2 certificaciones</div>
+      <div class="sub"><span data-es>University of Michigan &middot; Coursera &middot; 2 certificaciones</span><span data-en>University of Michigan &middot; Coursera &middot; 2 certifications</span></div>
     </div>
     <div class="tl-item reveal">
-      <div class="tl-date">2023 — Presente</div>
-      <h3>Ingeniería de Software — UPC</h3>
-      <div class="sub">Universidad Peruana de Ciencias Aplicadas &middot; Séptimo ciclo en curso<br>APIs REST, Arquitectura de Software, Aplicaciones Móviles, IoT, Análisis de Datos</div>
+      <div class="tl-date"><span data-es>2023 — Presente</span><span data-en>2023 — Present</span></div>
+      <h3><span data-es>Ingeniería de Software — UPC</span><span data-en>Software Engineering — UPC</span></h3>
+      <div class="sub"><span data-es>Universidad Peruana de Ciencias Aplicadas &middot; Séptimo ciclo en curso<br>APIs REST, Arquitectura de Software, Aplicaciones Móviles, IoT, Análisis de Datos</span><span data-en>Universidad Peruana de Ciencias Aplicadas &middot; 7th semester in progress<br>REST APIs, Software Architecture, Mobile Apps, IoT, Data Analytics</span></div>
     </div>
   </div>
 </section>
@@ -1080,8 +1155,10 @@ img { max-width: 100%; display: block; }
 <section class="contact" id="contact">
   <div class="reveal">
     <div class="about-label">// Let's connect</div>
-    <h2>Construyamos algo<br><span class="accent">juntos</span></h2>
-    <p class="desc">Si tienes un proyecto, una oportunidad o simplemente quieres conversar sobre tecnología, escríbeme.</p>
+    <h2 data-es>Construyamos algo<br><span class="accent">juntos</span></h2>
+    <h2 data-en>Let's build something<br><span class="accent">together</span></h2>
+    <p class="desc" data-es>Si tienes un proyecto, una oportunidad o simplemente quieres conversar sobre tecnología, escríbeme.</p>
+    <p class="desc" data-en>If you have a project, an opportunity or just want to talk about technology, reach out.</p>
     <div class="contact-links">
       <a href="mailto:giussepetaquiri@gmail.com" class="contact-btn">
         <svg viewBox="0 0 16 16" fill="none"><path d="M2 4l6 4 6-4M2 4v8h12V4H2z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
@@ -1110,6 +1187,19 @@ img { max-width: 100%; display: block; }
 
 </div>
 
+<script>
+function setLang(lang) {
+  document.documentElement.setAttribute('data-lang', lang);
+  document.querySelectorAll('.lang-btn').forEach(function(b) {
+    b.classList.toggle('active', b.textContent.trim() === lang.toUpperCase());
+  });
+  localStorage.setItem('lang', lang);
+}
+(function() {
+  var saved = localStorage.getItem('lang') || 'es';
+  setLang(saved);
+})();
+</script>
 <script>
 (function() {
   // Progress bar
